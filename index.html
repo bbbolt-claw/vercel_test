@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Vercel 动态网站演示</h1>
+  <p id="msg"></p>
+
+  <script>
+    fetch('/api/hello?name=小明')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('msg').innerText = data.message + '\n时间：' + data.time;
+      });
+  </script>
+</body>
+</html>
